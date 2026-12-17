@@ -1,0 +1,19 @@
+location:
+  name: Coimbatore, Tamil Nadu, India
+  latitude: 11.0018
+  longitude: 76.9947
+  units: celsius
+
+news:
+  api_key_env: NEWS_API_KEY
+  international_url: https://newsapi.org/v2/everything
+  india_url: https://newsapi.org/v2/top-headlines
+
+email:
+  sender: gokulsenthilkumar26@gmail.com
+  recipients:
+    - gokulspt40@gmail.com
+    - gokulsenthilkumar26@gmail.com
+  smtp_host: smtp.gmail.com
+  smtp_port: 465
+  password_env: GMAIL_APP_PASSWORD
